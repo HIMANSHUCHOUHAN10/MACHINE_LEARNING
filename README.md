@@ -78,7 +78,7 @@ Lab 1 includes:
 
 ## Author
 
-Devendra Kushwaha
+himanshu chouhan
 
 B.Tech Computer Engineering
 
